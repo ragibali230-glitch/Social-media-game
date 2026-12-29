@@ -1,0 +1,6 @@
+{
+  "name": "App Smash 3D",
+  "description": "Cinematic 3D physics target-smashing game where you fire a gleaming Focus Orb at glossy app-icon towers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

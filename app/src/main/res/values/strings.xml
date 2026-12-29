@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">App Smash 3D</string>
+    <string name="game_subtitle">FOCUS BACHAO!</string>
+    <string name="play_action">PLAY NOW</string>
+    <string name="levels_action">LEVELS</string>
+    <string name="settings_title">Settings</string>
+    <string name="parody_mode_label">Safe Parody Mode</string>
+    <string name="parody_mode_desc">Show playful parody app names &amp; badges instead of real names</string>
+    <string name="sound_label">Studio Audio SFX</string>
+    <string name="sound_desc">Procedural glass clacks, chimes, whooshes, and fanfares</string>
+    <string name="reset_progress_label">Reset Progress</string>
+    <string name="reset_progress_desc">Lock levels back to Stage 1 and clear saved stars</string>
+    <string name="camera_classic">Classic</string>
+    <string name="camera_hero">Dynamic</string>
+    <string name="camera_top">High</string>
+    <string name="drag_hint">Drag back &amp; release to fire Focus Orb</string>
+    <string name="level_clear_title">Focus Level: Legend!</string>
+    <string name="level_fail_title">Mummy ne phone pakad liya!</string>
+    <string name="next_level_action">NEXT LEVEL</string>
+    <string name="retry_action">RETRY</string>
+    <string name="menu_action">LEVELS</string>
+    <string name="bonus_orb_active">BONUS EXPLOSIVE ORB!</string>
+    <string name="ai_safe_warning">Protect AI</string>
+    <string name="cd_reset">Reset level</string>
+    <string name="cd_sound">Toggle sound</string>
+    <string name="cd_camera">Switch camera angle</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_levels">Open level selector</string>
+    <string name="cd_close">Close dialog</string>
+</resources>
